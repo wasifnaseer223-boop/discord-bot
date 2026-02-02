@@ -24,7 +24,7 @@ REST_HOUR = 16  # 4 PM
 REST_MINUTE = 0
 
 WORKOUT_HOURS = [16, 21]  # 4 PM and 10 PM
-WORKOUT_MINUTE = 38
+WORKOUT_MINUTE = 12
 
 MESSAGES = [
     "You can do it again. Start today.",
@@ -174,6 +174,7 @@ async def on_ready():
 # ================= RUN =================
 
 bot.run(TOKEN)
+
 
 
 
